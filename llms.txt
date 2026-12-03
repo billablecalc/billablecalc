@@ -32,6 +32,9 @@ A browser extension for Chrome, Firefox and Edge that bulk deletes your own Link
 - [How to delete your LinkedIn account permanently](https://billablecalc.com/guides/how-to-delete-linkedin-account-permanently.html): close vs hibernate, the 14-day window
 - [How to clean up your LinkedIn profile before a job search](https://billablecalc.com/guides/how-to-clean-up-linkedin-before-job-search.html): a 10-step checklist
 - [Redact vs Unpost vs Activity Cleaner](https://billablecalc.com/guides/redact-vs-unpost-vs-activity-cleaner.html): an honest comparison of tools that bulk delete LinkedIn activity
+- [Can LinkedIn ban you for bulk deleting posts?](https://billablecalc.com/guides/will-linkedin-ban-you-for-bulk-deleting-posts.html): what the User Agreement says, what a restriction looks like, a safe pace
+- [How to see all your comments and likes on LinkedIn](https://billablecalc.com/guides/how-to-see-all-your-comments-on-linkedin.html): Activity tabs, the app, and downloading your full history
+- [Best tools to bulk delete LinkedIn posts, comments and likes (2026)](https://billablecalc.com/guides/best-tools-to-bulk-delete-linkedin-posts.html): Activity Cleaner, Redact, Unpost, Block Party and doing it by hand
 - [How to delete all your Facebook comments and likes](https://billablecalc.com/guides/how-to-delete-all-facebook-comments-and-likes.html)
 
 ## BillableCalc Timer
