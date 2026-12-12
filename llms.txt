@@ -10,7 +10,7 @@ A browser extension for Chrome, Firefox and Edge that bulk deletes your own Link
 
 - Runs entirely in your browser. It never asks for your LinkedIn password and sends your LinkedIn data nowhere.
 - A dry run counts everything first and deletes nothing.
-- Free: up to 10 deletions a day. Pro: unlimited for $39/year, or a $9 pass for 7 days.
+- Free: up to 10 deletions a day. Pro: unlimited for $39/year, or a $7 pass for 7 days.
 - Good for: cleaning up a profile before a job search, removing old opinions or likes, starting fresh after a career change.
 
 - [Activity Cleaner home page](https://billablecalc.com/activity-cleaner.html): features, pricing, screenshots, FAQ
