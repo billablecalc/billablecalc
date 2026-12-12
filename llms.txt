@@ -71,7 +71,7 @@ A Chrome extension for freelancers that reminds you to start the timer when you 
 
 ## Optional
 
-- [Freelance contract and proposal template pack](https://billablecalc.com/templates.html): $12 one-time
+- [Freelance contract and proposal template pack](https://billablecalc.com/templates.html): $4.99 one-time
 - [How much to save for freelance taxes](https://billablecalc.com/guides/how-much-to-save-for-freelance-taxes.html)
 - [Billable hours and utilization rate](https://billablecalc.com/guides/billable-hours-utilization-rate.html)
 - [Terms and refund policy](https://billablecalc.com/terms.html)
